@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, accessible, and responsive web interface.">
+  <title>Project Title | UI/UX Foundation</title>
+
+  <!-- Google Fonts (Example: Inter for clean UI readability) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+  <!-- Accessibility: Skip to main content link for keyboard/screen-reader users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Primary Navigation -->
+ <header class="navbar" id="navbar">
+    <div class="nav-container">
+        <!-- Brand Logo -->
+         <div class="mylogo">
+        <img src="images/khadiza.png"width=50 alt="">
+        <a href="#" class="nav-logo">Khadiza <span>Islam</span></a>
+         </div>
+        
+
+        <!-- Navigation Links -->
+        <nav class="nav-menu" id="navMenu">
+            <ul class="nav-list">
+                <li><a href="#" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">portfolio</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#gallery" class="nav-link">gallery</a></li>
+                <li><a href="#contact" class="nav-btn">Let's Talk</a></li>
+            </ul>
+        </nav>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </div>
+</header>
+  
+
+  <!-- Main Page Content -->
+  <main id="main-content">
+    <section class="hero-section">
+    <div class="hero-container">
+
+        <!-- Left Column: Content -->
+        <div class="hero-content">
+
+            <span class="hero-greeting animate-text">
+                Hello, Welcome
+            </span>
+
+            <h1 class="hero-heading animate-text">
+                I Am <span>Khadiza Islam</span>
+            </h1>
+
+            <h2 class="hero-tagline animate-text">
+                A World Class Developer.
+            </h2>
+
+            <p class="hero-description animate-text">
+                I am a passionate developer who loves creating
+                beautiful, modern, and user-friendly digital
+                experiences. I turn creative ideas into
+                powerful and meaningful websites.
+            </p>
+
+            <div class="hero-buttons animate-text">
+                <a href="#contact" class="hero-btn">
+                    Hire Me
+                    <span>→</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Right Column: Profile Image -->
+        <div class="hero-image-container">
+
+            <div class="hero-glow"></div>
+
+            <div class="hero-image">
+                <img src="images/khadiza.png" 
+                     alt="Khadiza Islam">
+            </div>
+
+            <div class="floating-shape shape-one"></div>
+            <div class="floating-shape shape-two"></div>
+
+        </div>
+
+    </div>
+</section>
+<section class="about-section" id="about">
+    <div class="about-container">
+        <!-- Left Column: Visual Card / Highlights -->
+        <div class="about-visual">
+            <div class="about-card">
+                <span class="about-badge">UI/UX & Front-End</span>
+                <h3 class="about-card-title">Design Meets Clean Code</h3>
+                <p class="about-card-text">
+                    From visual concepts in Figma and Canva to responsive HTML, CSS, and JavaScript builds, every detail is crafted for clarity and speed.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Designs & Layouts</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">Responsive Focus</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Story & Skills -->
+        <div class="about-content">
+            <p class="section-eyebrow">About Me</p>
+            <h2 class="about-heading">Turning Ideas Into <span>Engaging Interfaces</span></h2>
+            <p class="about-paragraph">
+                I am Khadiza Islam, a UI/UX designer and front-end developer focused on building interfaces that look refined and feel effortless to use. Whether structuring layouts, refining typography, or writing clean front-end code, I care deeply about visual hierarchy and smooth user flow.
+            </p>
+            <p class="about-paragraph">
+                Alongside web design and front-end development, I also create digital visuals and brand assets—helping ideas stand out clearly across screens.
+            </p>
+
+            <div class="skill-tags">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">Canva</span>
+                <span class="skill-tag">Responsive UI</span>
+            </div>
+
+            <a href="#contact" class="about-btn">Work With Me</a>
+        </div>
+    </div>
+</section>
+<section class="projects-section" id="projects">
+    <div class="projects-container">
+        <!-- Section Header -->
+        <div class="projects-header">
+            <p class="section-eyebrow">Selected Work</p>
+            <h2 class="projects-heading">Featured <span>Projects</span></h2>
+            <p class="projects-subtitle">
+                A mix of responsive web interfaces, UI/UX concepts, and visual brand assets built with attention to detail.
+            </p>
+
+            <!-- Filter Buttons -->
+            <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+                <button class="filter-btn active" data-filter="all" type="button">All</button>
+                <button class="filter-btn" data-filter="web" type="button">Web & UI</button>
+                <button class="filter-btn" data-filter="design" type="button">Graphic Design</button>
+            </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card" data-category="web">
+                <div class="project-thumb thumb-gradient-1">
+                    <img src="images/canva.png" alt="Modern Developer Portfolio header visual" class="project-head-img">
+                    <span class="project-tag">Web & UI</span>
+                </div>
+                <div class="project-body">
+                    <h3 class="project-title">Modern Developer Portfolio</h3>
+                    <p class="project-desc">
+                        Responsive split-column hero layout, glassmorphic navigation, and smooth scroll interactions built with HTML, CSS, and JavaScript.
+                    </p>
+                    <div class="project-stack">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#contact" class="project-link">Request Case Study →</a>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card" data-category="design">
+                <div class="project-thumb thumb-gradient-2">
+                    <img src="images/e-commerce.png" alt="Boutique Brand & Campaign Banners header visual" class="project-head-img">
+                    <span class="project-tag">Graphic Design</span>
+                </div>
+                <div class="project-body">
+                    <h3 class="project-title">Boutique Brand & Campaign Banners</h3>
+                    <p class="project-desc">
+                        High-resolution promotional banners and cohesive social media visuals crafted in Canva and Figma for women's apparel branding.
+                    </p>
+                    <div class="project-stack">
+                        <span>Canva</span>
+                        <span>Figma</span>
+                        <span>Brand Identity</span>
+                    </div>
+                    <a href="#contact" class="project-link">View Visuals →</a>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card" data-category="web">
+                <div class="project-thumb thumb-gradient-3">
+                    <img src="images/font-end.png" alt="Interactive Landing Page System header visual" class="project-head-img">
+                    <span class="project-tag">Web & UI</span>
+                </div>
+                <div class="project-body">
+                    <h3 class="project-title">Interactive Landing Page System</h3>
+                    <p class="project-desc">
+                        Clean modular UI components, animated gradient surfaces, and mobile-first breakpoints designed for fast loading and readability.
+                    </p>
+                    <div class="project-stack">
+                        <span>UI/UX</span>
+                        <span>Flexbox & Grid</span>
+                        <span>Responsive</span>
+                    </div>
+                    <a href="#contact" class="project-link">Explore Layout →</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="services-section" id="services">
+    <div class="services-container">
+        <!-- Section Header -->
+        <div class="services-header">
+            <p class="section-eyebrow">What I Offer</p>
+            <h2 class="services-heading">My <span>Services</span></h2>
+            <p class="services-subtitle">
+                End-to-end visual design and responsive front-end development tailored to make your brand look sharp across every screen.
+            </p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon" aria-hidden="true">01</div>
+                <h3 class="service-title">UI/UX Web Design</h3>
+                <p class="service-desc">
+                    User-centered wireframes, clean visual hierarchy, and modern interface prototypes designed in Figma with clarity and usability first.
+                </p>
+                <ul class="service-features">
+                    <li>Landing Page & Portfolio Design</li>
+                    <li>Wireframing & Interactive Prototypes</li>
+                    <li>Color & Typography Systems</li>
+                </ul>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon" aria-hidden="true">02</div>
+                <h3 class="service-title">Front-End Development</h3>
+                <p class="service-desc">
+                    Translating designs into fast, semantic, and fully responsive websites using clean HTML5, modern CSS3, and interactive JavaScript.
+                </p>
+                <ul class="service-features">
+                    <li>Mobile-First Responsive Layouts</li>
+                    <li>Smooth CSS & JS Animations</li>
+                    <li>Cross-Browser Clean Code</li>
+                </ul>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon" aria-hidden="true">03</div>
+                <h3 class="service-title">Graphic & Brand Assets</h3>
+                <p class="service-desc">
+                    Eye-catching promotional banners, social media graphics, and cohesive brand visuals crafted in Canva and Figma for online businesses.
+                </p>
+                <ul class="service-features">
+                    <li>Social Media & Ad Banners</li>
+                    <li>Brand Identity & Visual Kits</li>
+                    <li>High-Resolution Print & Web Graphics</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="portfolio-section" id="portfolio">
+    <div class="portfolio-container">
+        <!-- Section Header -->
+        <div class="portfolio-header">
+            <p class="section-eyebrow">Visual Showcase</p>
+            <h2 class="portfolio-heading">Creative <span>Portfolio</span></h2>
+            <p class="portfolio-subtitle">
+                Click any piece below to inspect the layout, typography, and visual details up close.
+            </p>
+        </div>
+
+        <!-- Portfolio Gallery Grid -->
+        <div class="portfolio-grid">
+            <!-- Item 1 -->
+            <figure class="portfolio-item" data-title="E-Commerce Fashion Brand Kit" data-role="Brand Identity & Social Banners">
+                <div class="portfolio-media media-tone-1">
+                    <img src="images/al-baraka girll.png" alt="E-Commerce Fashion Brand Kit" onerror="this.style.display='none'">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Brand & Graphics</span>
+                        <h3 class="portfolio-item-title">E-Commerce Fashion Brand Kit</h3>
+                        <button class="preview-btn" type="button">Quick Preview</button>
+                    </div>
+                </div>
+            </figure>
+
+            <!-- Item 2 -->
+            <figure class="portfolio-item" data-title="Personal Developer Website UI" data-role="UI/UX Design & Front-End">
+                <div class="portfolio-media media-tone-2">
+                    <img src="images/ui compoenent.png" alt="Personal Developer Website UI" onerror="this.style.display='none'">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Web Design</span>
+                        <h3 class="portfolio-item-title">Personal Developer Website UI</h3>
+                        <button class="preview-btn" type="button">Quick Preview</button>
+                    </div>
+                </div>
+            </figure>
+
+            <!-- Item 3 -->
+            <figure class="portfolio-item" data-title="Promotional Campaign Series" data-role="Digital Marketing Visuals">
+                <div class="portfolio-media media-tone-3">
+                    <img src="images/buld digital marketing.png" alt="Promotional Campaign Series" onerror="this.style.display='none'">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Canva & Figma</span>
+                        <h3 class="portfolio-item-title">Promotional Campaign Series</h3>
+                        <button class="preview-btn" type="button">Quick Preview</button>
+                    </div>
+                </div>
+            </figure>
+
+            <!-- Item 4 -->
+            <figure class="portfolio-item" data-title="Responsive Landing Page System" data-role="HTML, CSS & JS Component Library">
+                <div class="portfolio-media media-tone-4">
+                    <img src="images/font-end.png" alt="Responsive Landing Page System" onerror="this.style.display='none'">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Front-End</span>
+                        <h3 class="portfolio-item-title">Responsive Landing Page System</h3>
+                        <button class="preview-btn" type="button">Quick Preview</button>
+                    </div>
+                </div>
+            </figure>
+        </div>
+    </div>
+
+    <!-- Lightbox Preview Modal -->
+    <div class="portfolio-modal" id="portfolioModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close preview">×</button>
+            <div class="modal-visual" id="modalVisual"></div>
+            <div class="modal-info">
+                <span class="modal-role" id="modalRole"></span>
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <a href="#contact" class="modal-cta" id="modalCta">Inquire About Similar Work</a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="skills" id="skills">
+  <div class="skills-container">
+    <div class="skills-header">
+      <span class="section-tag">Concept to Launch</span>
+      <h2 class="section-heading">My <span>Skills</span></h2>
+      <p class="section-subtitle">
+        A balanced blend of modern front-end engineering and visual design tools used to bring digital products from concept to launch.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      <!-- HTML -->
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <h3 class="skill-title">HTML5</h3>
+          <span class="skill-level">95%</span>
+        </div>
+        <p class="skill-desc">Structured semantic markup, accessible landmarks, forms, and clean SEO-ready document foundations.</p>
+        <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+          <div class="skill-progress" data-progress="95"></div>
+        </div>
+        <div class="skill-tags">
+          <span>Semantic HTML5</span>
+          <span>Accessibility</span>
+          <span>Clean Structure</span>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <h3 class="skill-title">CSS3</h3>
+          <span class="skill-level">92%</span>
+        </div>
+        <p class="skill-desc">Responsive layouts with Grid and Flexbox, custom CSS variables, gradients, glassmorphism, and keyframe motion.</p>
+        <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+          <div class="skill-progress" data-progress="92"></div>
+        </div>
+        <div class="skill-tags">
+          <span>Flexbox & Grid</span>
+          <span>Responsive UI</span>
+          <span>Keyframe Motion</span>
+        </div>
+      </div>
+
+      <!-- JavaScript -->
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <h3 class="skill-title">JavaScript</h3>
+          <span class="skill-level">86%</span>
+        </div>
+        <p class="skill-desc">Interactive UI controls, DOM state updates, smooth navigation, scroll behavior, and client-side polish.</p>
+        <div class="skill-bar" role="progressbar" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+          <div class="skill-progress" data-progress="86"></div>
+        </div>
+        <div class="skill-tags">
+          <span>ES6+</span>
+          <span>DOM Manipulation</span>
+          <span>Interactive States</span>
+        </div>
+      </div>
+
+      <!-- Figma & Canva -->
+      <div class="skill-card">
+        <div class="skill-card-top">
+          <h3 class="skill-title">Figma & Canva</h3>
+          <span class="skill-level">93%</span>
+        </div>
+        <p class="skill-desc">Interface wireframes, reusable design tokens, brand assets, banners, and launch-ready visual collateral.</p>
+        <div class="skill-bar" role="progressbar" aria-valuenow="93" aria-valuemin="0" aria-valuemax="100">
+          <div class="skill-progress" data-progress="93"></div>
+        </div>
+        <div class="skill-tags">
+          <span>Figma UI/UX</span>
+          <span>Canva Graphics</span>
+          <span>Brand Visuals</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gallery-section" id="gallery">
+    <div class="gallery-container">
+        <!-- Section Header -->
+        <div class="gallery-header">
+            <p class="section-eyebrow">Visual Archive</p>
+            <h2 class="gallery-heading">Design <span>Gallery</span></h2>
+            <p class="gallery-subtitle">
+                A curated snapshot of UI layouts, poster concepts, social graphics, and visual experiments.
+            </p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+            <div class="gallery-tile gallery-tile-wide">
+                <img src="images/design gallery.png" alt="Editorial UI layout preview" class="gallery-img" onerror="this.style.display='none'">
+                <div class="gallery-caption">
+                    <span>UI Showcase</span>
+                    <h3>Dark Mode Web Concept</h3>
+                </div>
+            </div>
+
+            <div class="gallery-tile">
+                <img src="images/social campaign.png" alt="Brand banner visual" class="gallery-img" onerror="this.style.display='none'">
+                <div class="gallery-caption">
+                    <span>Canva Design</span>
+                    <h3>Social Campaign Banner</h3>
+                </div>
+            </div>
+
+            <div class="gallery-tile">
+                <img src="images/compoent and drid stud.png" alt="Figma component frame" class="gallery-img" onerror="this.style.display='none'">
+                <div class="gallery-caption">
+                    <span>Figma Frame</span>
+                    <h3>Component & Grid Study</h3>
+                </div>
+            </div>
+
+            <div class="gallery-tile">
+                <img src="images/tpyeprography .png" alt="Typography and color study" class="gallery-img" onerror="this.style.display='none'">
+                <div class="gallery-caption">
+                    <span>Visual Identity</span>
+                    <h3>Palette & Type Exploration</h3>
+                </div>
+            </div>
+
+            <div class="gallery-tile gallery-tile-wide">
+                <img src="images/responsive layout preview.png" alt="Responsive screen composition" class="gallery-img" onerror="this.style.display='none'">
+                <div class="gallery-caption">
+                    <span>Front-End Build</span>
+                    <h3>Responsive Layout Preview</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact-section" id="contact">
+    <div class="contact-container">
+        <!-- Left Column: Direct Info -->
+        <div class="contact-info">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 class="contact-heading">Let's Build Something <span>Great Together</span></h2>
+            <p class="contact-description">
+                Have a website idea, UI/UX project, or brand design in mind? Send a message below and I'll get back to you promptly.
+            </p>
+
+            <div class="contact-details">
+                <div class="detail-item">
+                    <span class="detail-label">Email</span>
+                    <a href="mailto:natoreecommerce@gmail.com" class="detail-value">hello@khadizaislam.com</a>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Availability</span>
+                    <span class="detail-value">Open for Freelance & Collaborations</span>
+                </div>
+                <div class="detail-item">
+                    <span class="detail-label">Specialties</span>
+                    <span class="detail-value">UI/UX Design • Front-End Dev • Brand Graphics</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Column: Interactive Form -->
+        <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="senderName">Your Name</label>
+                    <input type="text" id="senderName" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="senderEmail">Email Address</label>
+                    <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="projectType">Project Type</label>
+                    <select id="projectType" name="projectType">
+                        <option value="Website Design & Development">Website Design & Development</option>
+                        <option value="UI/UX Design (Figma)">UI/UX Design (Figma)</option>
+                        <option value="Graphic & Brand Assets (Canva)">Graphic & Brand Assets (Canva)</option>
+                        <option value="Other Collaboration">Other Collaboration</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="senderMessage">Project Details</label>
+                    <textarea id="senderMessage" name="message" rows="4" placeholder="Tell me a little about your goals, timeline, or design ideas..." required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-btn" id="contactSubmitBtn">Send Message</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+  </main>
+
+
+  <!-- Site Footer -->
+<footer class="site-footer" id="contact">
+    <div class="footer-container">
+        <!-- Column 1: Brand & Bio -->
+        <div class="footer-col brand-col">
+            <a href="#" class="footer-logo">Khadiza <span>Islam</span></a>
+            <p class="footer-about">
+                Crafting clean, responsive, and user-centric digital experiences. Let's collaborate to turn your vision into reality.
+            </p>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn" class="social-icon">in</a>
+                <a href="#" aria-label="GitHub" class="social-icon">gh</a>
+                <a href="#" aria-label="Dribbble" class="social-icon">dr</a>
+                <a href="#" aria-label="Behance" class="social-icon">be</a>
+            </div>
+        </div>
+
+        <!-- Column 2: Quick Navigation -->
+        <div class="footer-col">
+            <h3 class="footer-title">Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3: Services -->
+        <div class="footer-col">
+            <h3 class="footer-title">Expertise</h3>
+            <ul class="footer-links">
+                <li><a href="#services">UI/UX Web Design</a></li>
+                <li><a href="#services">Front-End Development</a></li>
+                <li><a href="#services">Responsive Layouts</a></li>
+                <li><a href="#services">Brand & Graphic Assets</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4: Direct Contact -->
+        <div class="footer-col">
+            <h3 class="footer-title">Get In Touch</h3>
+            <p class="footer-contact-text">Have a project in mind?</p>
+            <a href="natoreeommerce@gmail" class="footer-email">natoreecommerce@.com</a>
+            <button class="copy-email-btn" id="copyEmailBtn" data-email="natoreecommerce@gmail.com">
+                Copy Email Address
+            </button>
+        </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> Khadiza Islam. All rights reserved.</p>
+        <button class="back-to-top" id="backToTopBtn" aria-label="Back to top">↑ Top</button>
+    </div>
+</footer>
+  </footer>
+
+  <!-- Main JavaScript (Deferred so it never blocks HTML rendering) -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
